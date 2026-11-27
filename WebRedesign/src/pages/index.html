@@ -1,0 +1,93 @@
+<Layout title="anagnorisis - home">
+  <!-- prettier-ignore -->
+  <markdown>
+      # anagnorisis
+
+      ---
+
+      ## 0x1 - About
+      #### he/him &bull; CST
+
+      I'm a relaxed and introverted individual from United States.
+      I go by anagnorisis or undefinedcode online.
+      I love implementing details in the work I do; I value my work efforts. You will learn way more about me on a personal level at my [about](/about.html) page.
+
+      ---
+
+      ## 0x2 - Work
+
+      I work with many languages, including C++, C & C#
+      I've also worked with other languages such as JavaScript, Typescript, Python & Assembly and other web development languages with frameworks such as Tailwind, Svelte, Astro, and more.
+      You can view my projects on my [GitHub](https://github.com/undefinedcode0).
+
+      I currently work at Phosphor Games, a small roblox game development group, as a lighting manager. You can view my work [here](/content/lightmgr.html).
+
+      ---
+
+      ## 0x3 - Contact
+
+      Feel free to email me or shoot me a dm on Discord.
+
+      Email me at anoncyn@proton.me
+      or DM me at Discord @undefinedcode
+
+      If the contents are confidential, encrypt your message with my PGP public key: [/pgp.asc](/pgp.asc)
+      Fingerprint: 50ED81788A7DF34B48DC67ACC4C2C082662955B7
+  </markdown>
+
+  <form id="msg-form" class="msg-form">
+    <label for="msg-handle">name (optional)</label>
+    <input id="msg-handle" name="handle" type="text" maxlength="50" autocomplete="off" data-lpignore="true" data-1p-ignore data-form-type="other" />
+
+    <label for="msg-body">message</label>
+    <textarea id="msg-body" name="message" rows="4" maxlength="1000" required></textarea>
+
+    <input id="msg-hp" name="hp" type="text" tabindex="-1" autocomplete="off" class="msg-hp" />
+
+    <button type="submit">send</button>
+    <span id="msg-status" class="muted" role="status"></span>
+  </form>
+
+  <script>
+    (() => {
+      const ENDPOINT = "https://web-v8-cursors.undefinedcode.workers.dev/message";
+      const form = document.getElementById("msg-form");
+      const status = document.getElementById("msg-status");
+      const button = form.querySelector("button");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const name = document.getElementById("msg-handle").value;
+        const message = document.getElementById("msg-body").value.trim();
+        const hp = document.getElementById("msg-hp").value;
+
+        if (!message) return;
+
+        button.disabled = true;
+        status.textContent = "sending...";
+
+        try {
+          const res = await fetch(ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ name, message, hp }),
+          });
+          const data = await res.json();
+
+          if (data.ok) {
+            status.textContent = "sent.";
+            form.reset();
+          } else if (res.status === 429) {
+            status.textContent = "slow down, try again in a bit.";
+          } else {
+            status.textContent = "failed to send, try again later.";
+          }
+        } catch {
+          status.textContent = "failed to send, try again later.";
+        } finally {
+          button.disabled = false;
+        }
+      });
+    })();
+  </script>
+</Layout>

@@ -1,0 +1,12 @@
+<nav>
+  <a href="/">home</a>
+  <a href="/projects.html">projects</a>
+  <a href="/writing.html">writing</a>
+  <a href="/about.html">about</a>
+</nav>
+
+<script>
+  document.querySelectorAll('nav a').forEach(link => {
+    if (link.href === location.href) link.classList.add('active');
+  });
+</script>
