@@ -14,8 +14,10 @@ author: 'undefinedcode'
 - Birth Date: October 24, 2004
 - Pronouns: They/Them
 
-## Concept art of Xena done by Verum:
+## Concept art of Xena:
 
+![Art of Xena done by Vorhanden](/assets/vorhanden1.jpg)
+![Art of Xena done by Vorhanden](/assets/vorhanden2.jpg)
 ![Art of Xena done by Verum](/assets/wsdrf.png)
 
 ## Overview
@@ -24,7 +26,7 @@ Xena is a dealer on the outskirts of Russia, living off of cybernetic augments. 
 
 ## Key Incident
 
-On a solo mission, Xena walked into a place heavily rigged with explosives by their enemies. They felt an uneasy silence in the atmosphere, yet still continued alone just to get done with this mission... then BOOM! The explosion hurled their back six feet into a wall, knocking them out cold. Shrapnel from the explosives teared through their vital organs. Everything happened all at once, they suffered from major blood loss, woke up on a table where they were operated on. They never wanted the neurotech, but she was forced to endure the surgery due to a contract she had signed when she became a dealer. They saw that the surgeons made experiments on them... Because of this, they refuse solo missions and require a partner or backup team. Due to their injuries, they cannot feel part of their face, more specifically their left eye.
+On a solo mission, Xena walked into a place heavily rigged with explosives by their enemies. They felt an uneasy silence in the atmosphere, yet still continued alone just to get done with this mission... then BOOM! The explosion hurled their back six feet into a wall, knocking them out cold. Shrapnel from the explosives teared through their vital organs. Everything happened all at once, they suffered from major blood loss, woke up on a table where they were operated on. They never wanted the neurotech, but they wer forced to endure the surgery due to a contract they had signed when they became a dealer. They saw that the surgeons made experiments on them... Because of this, they refuse solo missions and require a partner or backup team. Due to their injuries, they cannot feel part of their face, more specifically their left eye.
 
 ## Hobbies
 
@@ -34,18 +36,24 @@ On a solo mission, Xena walked into a place heavily rigged with explosives by th
 
 ## Past Life
 
-In their younger years, when they were in school, they struggled to socialize with their peers and didn't participate much. They were always called out for being a "weird kid" because "they didn't act like other girls." School counselors tried to recommend their parents' programs to enroll her in, but none worked for their because "all of it is the same bullshit like always."
+In their younger years, when they were in school, they struggled to socialize with their peers and didn't participate much. They were always called out for being a "weird kid" because "they didn't act like other girls." School counselors tried to recommend their parents' programs to enroll them in, but none worked for their because "all of it is the same bullshit like always."
 
-Personality: Xena is cautious in approach due to past betrayals, but bluntly honest when they choose to engage, and emotionally intelligent.
+## IN THE FUTURE
 
-## Appearance:
+// WIP \\
+
+## Personality
+
+Xena is cautious in approach due to past betrayals, but bluntly honest when they choose to engage, and emotionally intelligent.
+
+## Past Appearance (while in their underground organization):
 
 - Eyes: White pupils with a red outline. Right iris, stylized red X. Left iris, stylized red O.
 - Hair: Shoulder length dark brown messy hair.
 - Body: Barcode Indetification engraved on the back of the neck, and codename engraved on the right shoulder.
   - Scars: 4 way pattern that represents a cross. The pattern of the scar is complex and unique to each model, used for identification.
 
-## Clothes:
+## Clothes (while in their underground organization):
 
 - On duty: a patched tactical outfit; helmet/hat, visor to see their vitals, plate carrier, fingerless gloves, heavy-duty boots. All beat up and stitched back together.
 - Palette: muddy brown, dark gray with dirty yellow and red highlights.
